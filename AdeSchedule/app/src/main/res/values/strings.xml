@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Mon EDT RT</string>
+    <string name="channel_name">Changements emploi du temps</string>
+    <string name="channel_description">Notifications quand un cours est ajouté, modifié ou supprimé</string>
+    <string name="last_sync_prefix">Dernière vérification : </string>
+    <string name="no_events">Aucun cours trouvé pour ton groupe. Tire vers le bas pour rafraîchir.</string>
+</resources>

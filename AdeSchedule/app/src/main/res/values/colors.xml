@@ -1,0 +1,9 @@
+<resources>
+    <color name="purple_700">#3F51B5</color>
+    <color name="purple_200">#C5CAE9</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="event_bg">#F5F5F5</color>
+    <color name="header_bg">#3F51B5</color>
+</resources>
